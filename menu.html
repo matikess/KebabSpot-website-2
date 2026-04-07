@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | KEBAB Spot Košice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fiery-orange: #FF4D00;
+            --gold: #FFB800;
+            --charcoal: #0a0a0a;
+        }
+        body {
+            background-color: var(--charcoal);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+        }
+        h1, h2, h3 { font-family: 'Bebas Neue', cursive; letter-spacing: 1px; }
+        .text-gradient {
+            background: linear-gradient(to right, var(--fiery-orange), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .menu-category-title {
+            border-left: 4px solid var(--fiery-orange);
+            padding-left: 15px;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+        .item-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.3s ease;
+        }
+        .item-card:hover {
+            border-color: var(--fiery-orange);
+            background: rgba(255,255,255,0.05);
+        }
+        .price-tag { color: var(--gold); font-family: 'Bebas Neue'; font-size: 1.4rem; }
+    </style>
+</head>
+<body class="pb-20">
+
+    <!-- Simple Navigation -->
+    <nav class="p-6">
+        <a href="index.html" class="flex items-center text-gray-400 hover:text-white transition group">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            Späť na hlavnú stránku
+        </a>
+    </nav>
+
+    <header class="text-center mt-10 mb-20 px-6">
+        <h1 class="text-6xl md:text-8xl uppercase leading-none">Kompletná <span class="text-gradient">Ponuka</span></h1>
+        <p class="text-gray-500 tracking-widest uppercase mt-4">Poctivý street food v srdci Košíc</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-20">
+
+        <!-- POLIEVKY -->
+        <section>
+            <h2 class="text-4xl menu-category-title">Krémová polievka</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="item-card p-5 flex justify-between items-center rounded-lg">
+                    <div>
+                        <h3 class="text-2xl">Podľa dennej ponuky</h3>
+                        <p class="text-sm text-gray-400 italic">Samostatne</p>
+                    </div>
+                    <span class="price-tag text-right">3,90 €</span>
+                </div>
+                <div class="item-card p-5 flex justify-between items-center rounded-lg border-dashed border-orange-900/50">
+                    <div>
+                        <h3 class="text-2xl">K menu</h3>
+                        <p class="text-sm text-gray-400 italic">Zvýhodnená cena k hlavnému jedlu</p>
+                    </div>
+                    <span class="price-tag text-right">1,00 €</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEBAB SAMOSTATNE -->
+        <section>
+            <h2 class="text-4xl menu-category-title text-gradient">Kebab (samostatne)</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Pide kebab</h3>
+                            <span class="price-tag">6,20 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">turecký chlieb, kuracie mäso, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Mini Dürüm kebab</h3>
+                            <span class="price-tag">4,90 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, tortilla, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Dürüm kebab</h3>
+                            <span class="price-tag">6,20 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, tortilla, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Dürüm kebab XXL</h3>
+                            <span class="price-tag">8,90 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, tortilla, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between border-l-4 border-orange-500">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Kebab tanier</h3>
+                            <span class="price-tag">7,40 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, ryža/hranolky, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Kebab box</h3>
+                            <span class="price-tag">6,40 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, fresh zelenina, ryža/hranolky, dresing na výber</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between border-l-4 border-yellow-500">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl uppercase">Cheese Dürüm</h3>
+                            <span class="price-tag">7,90 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, tortilla, fresh zelenina, dresing na výber, vyprážaný syr</p>
+                    </div>
+                </div>
+                <!-- Item -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl uppercase">Cheese Pide</h3>
+                            <span class="price-tag">6,90 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">kuracie mäso, turecký chlieb, fresh zelenina, dresing na výber, vyprážaný syr</p>
+                    </div>
+                </div>
+                <!-- Falafel Section in Grid -->
+                <div class="item-card p-6 rounded-xl flex flex-col justify-between border-green-900/30">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <h3 class="text-2xl">Falafel tanier</h3>
+                            <span class="price-tag">7,20 €</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">falafel, ryža/hranolky, fresh zelenina, dresing na výber</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEBAB MENU -->
+        <section class="bg-white/5 p-8 rounded-3xl border border-white/10">
+            <h2 class="text-4xl menu-category-title">Kebab Menu <span class="text-sm font-light text-gray-400 lowercase tracking-normal font-sans ml-4">(+ 150g hranolky + nápoj)</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
+                <!-- List style for menu -->
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Pide kebab Menu</span>
+                    <span class="text-[#FFB800] font-bold">8,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Mini Dürüm kebab Menu</span>
+                    <span class="text-[#FFB800] font-bold">6,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Dürüm kebab Menu</span>
+                    <span class="text-[#FFB800] font-bold">8,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2 font-bold text-orange-500">
+                    <span class="text-lg uppercase">Dürüm kebab XXL Menu</span>
+                    <span class="text-[#FFB800]">10,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Kebab tanier Menu s ryžou/hranolkami</span>
+                    <span class="text-[#FFB800] font-bold">8,60 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Kebab box Menu s ryžou/hranolkami</span>
+                    <span class="text-[#FFB800] font-bold">7,60 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Cheese Dürüm kebab Menu</span>
+                    <span class="text-[#FFB800] font-bold">9,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Cheese Pide kebab Menu</span>
+                    <span class="text-[#FFB800] font-bold">8,90 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Falafel Tanier Menu</span>
+                    <span class="text-[#FFB800] font-bold">8,20 €</span>
+                </div>
+                <div class="flex justify-between border-b border-white/5 pb-2">
+                    <span class="text-lg">Falafel Dürüm Menu</span>
+                    <span class="text-[#FFB800] font-bold">8,50 €</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BURGERY -->
+        <section>
+            <h2 class="text-4xl menu-category-title text-gradient">Burger & Burger Menu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Smash Burger -->
+                <div class="item-card p-8 rounded-2xl border-2 border-white/5">
+                    <h3 class="text-3xl mb-1">Smash Burger</h3>
+                    <p class="text-gray-400 text-sm mb-4 italic">brioška, hovädzie mäso, slanina, majonéza, cheddar, nakladaná uhorka, nakladaná červená cibuľa</p>
+                    <div class="flex gap-4">
+                        <div class="bg-black/40 p-3 rounded flex-1">
+                            <p class="text-xs uppercase text-gray-500">Samostatne</p>
+                            <p class="text-2xl price-tag">8,90 €</p>
+                        </div>
+                        <div class="bg-orange-500/20 p-3 rounded flex-1 border border-orange-500/30">
+                            <p class="text-xs uppercase text-orange-500">Menu (+hranolky, nápoj)</p>
+                            <p class="text-2xl price-tag">9,90 €</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smash Chilli Burger -->
+                <div class="item-card p-8 rounded-2xl border-2 border-white/5">
+                    <h3 class="text-3xl mb-1">Smash Chilli Burger</h3>
+                    <p class="text-gray-400 text-sm mb-4 italic">brioška, hovädzie mäso, slanina, majonéza, cheddar, nakladaná uhorka, nakladaná červená cibuľa, chilli</p>
+                    <div class="flex gap-4">
+                        <div class="bg-black/40 p-3 rounded flex-1">
+                            <p class="text-xs uppercase text-gray-500">Samostatne</p>
+                            <p class="text-2xl price-tag">8,90 €</p>
+                        </div>
+                        <div class="bg-orange-500/20 p-3 rounded flex-1 border border-orange-500/30">
+                            <p class="text-xs uppercase text-orange-500">Menu (+hranolky, nápoj)</p>
+                            <p class="text-2xl price-tag">9,90 €</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 py-10 text-center border-t border-white/5 opacity-50 text-sm italic">
+        <p>Jedz. Označ. Zdieľaj. @kebabspotkosice</p>
+    </footer>
+
+</body>
+</html>

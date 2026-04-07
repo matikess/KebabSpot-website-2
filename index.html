@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEBAB Spot Košice | Najlepší kebab v meste</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fiery-orange: #FF4D00;
+            --deep-red: #B91C1C;
+            --gold: #FFB800;
+            --charcoal: #121212;
+        }
+
+        body {
+            background-color: var(--charcoal);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bebas Neue', cursive;
+            letter-spacing: 2px;
+        }
+
+        .btn-primary {
+            background-color: var(--fiery-orange);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-family: 'Bebas Neue';
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--gold);
+            transform: scale(1.05);
+            color: black;
+        }
+
+        .menu-card {
+            background: #1a1a1a;
+            border-bottom: 4px solid var(--fiery-orange);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, var(--fiery-orange), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 2px solid var(--gold);
+        }
+
+        html, body {
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 py-4 px-6 flex justify-between items-center">
+        <div class="text-3xl font-bold tracking-tighter uppercase">KEBAB<span class="text-[#FF4D00]">SPOT</span></div>
+        <div class="hidden md:flex space-x-8 font-bold uppercase text-sm">
+            <!-- PREPOJENIE NA MENU.HTML -->
+            <a href="menu.html" class="hover:text-[#FF4D00] transition">Menu</a>
+            <a href="#o-nas" class="hover:text-[#FF4D00] transition">O nás</a>
+            <a href="#recenzie" class="hover:text-[#FF4D00] transition">Recenzie</a>
+            <a href="#kontakt" class="hover:text-[#FF4D00] transition">Kontakt</a>
+        </div>
+    </nav>
+
+    <!-- New Hero Section -->
+    <header class="relative min-h-screen pt-24 pb-12 flex items-center overflow-hidden">
+        
+        <!-- Background Text Decoration -->
+        <div class="absolute top-1/2 left-0 w-full -translate-y-1/2 opacity-[0.03] pointer-events-none select-none overflow-hidden rotate-[-10deg]">
+            <h1 class="text-[25vw] leading-none font-black text-white whitespace-nowrap uppercase">
+                KEBAB KEBAB KEBAB KEBAB
+            </h1>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            
+            <!-- Left Side: Text Content -->
+            <div class="order-2 lg:order-1">
+                <div class="inline-flex items-center space-x-3 mb-6">
+                    <span class="w-12 h-[2px] bg-[#FF4D00]"></span>
+                    <span class="uppercase tracking-[0.3em] text-[#FFB800] font-bold text-sm">Košice / Boženy Němcovej</span>
+                </div>
+                
+                <h1 class="text-6xl md:text-8xl lg:text-9xl mb-6 leading-[0.85] uppercase">
+                    Chuť, ktorá <br> 
+                    <span class="text-gradient italic">ťa dostane</span>
+                </h1>
+                
+                <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-lg leading-relaxed border-l-4 border-[#FF4D00] pl-6">
+                    Zabudni na priemerný street-food. V <span class="text-white font-bold">KEBAB SPOT</span> robíme veci poctivo – od vlastných dresingov až po brutálne porcie, ktoré ťa nenechajú hladným.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <!-- TLAČIDLO PREPOJENÉ NA MENU.HTML -->
+                    <a href="menu.html" class="btn-primary px-12 py-5 rounded-none flex items-center justify-center group shadow-xl">
+                        Pozrieť celé menu
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                    <a href="#kontakt" class="px-12 py-5 border-2 border-white/20 hover:border-[#FFB800] transition-all font-['Bebas_Neue'] text-2xl flex items-center justify-center group">
+                        Kde nás nájdeš?
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="mt-12 grid grid-cols-3 gap-4 border-t border-white/10 pt-8">
+                    <div>
+                        <div class="text-2xl font-bold text-[#FFB800]">100%</div>
+                        <div class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Čerstvé mäso</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-[#FFB800]">4.9 ★</div>
+                        <div class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Hodnotenie</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-[#FFB800]">Dnes do 23:00</div>
+                        <div class="text-[10px] uppercase tracking-widest text-gray-500 font-bold">Otvorené</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Visual Content -->
+            <div class="order-1 lg:order-2 relative group">
+                <div class="absolute -inset-4 bg-[#FF4D00]/20 blur-3xl rounded-full opacity-50 group-hover:opacity-80 transition-opacity duration-700"></div>
+                
+                <div class="relative z-10 rounded-2xl overflow-hidden transform rotate-2 group-hover:rotate-0 transition-transform duration-500 border-2 border-white/10 shadow-2xl">
+                    <img src="pict.jpg" alt="Najlepší Kebab v Košiciach" class="w-full h-[400px] md:h-[600px] object-cover scale-110 group-hover:scale-100 transition-transform duration-700">
+                    
+                    <div class="absolute bottom-0 right-0 bg-[#FFB800] text-black p-6 font-['Bebas_Neue'] text-4xl leading-none">
+                        Najväčšie <br> porcie
+                    </div>
+                </div>
+
+                <!-- Floating Customer Trust Badge -->
+                <div class="absolute -top-6 -left-6 z-20 bg-black/90 backdrop-blur-md p-4 border border-white/10 shadow-xl hidden md:block">
+                    <div class="flex items-center space-x-3">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-orange-500 border-2 border-black flex items-center justify-center text-[10px] font-bold">MB</div>
+                            <div class="w-8 h-8 rounded-full bg-red-500 border-2 border-black flex items-center justify-center text-[10px] font-bold">AS</div>
+                            <div class="w-8 h-8 rounded-full bg-yellow-500 border-2 border-black flex items-center justify-center text-[10px] font-bold">PC</div>
+                        </div>
+                        <div class="text-[10px] font-bold uppercase tracking-tighter">
+                            <span class="text-[#FFB800]">38+</span> Recenzií zákazníkov
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="o-nas" class="py-24 px-6 max-w-5xl mx-auto text-center">
+        <h2 class="text-6xl mb-8 uppercase">Poctivý Street Food</h2>
+        <p class="text-gray-400 leading-relaxed text-xl font-light italic">
+            V Kebab Spot si zakladáme na kvalite, ktorú pocítite v každom súste. Naše mäso je vždy šťavnaté a dobre ochutené, zelenina prichádza čerstvá každé ráno a porcie sú také veľké, že budete mať problém ich dojesť.
+        </p>
+    </section>
+
+    <!-- Preview Menu Section -->
+    <section class="py-20 bg-black/30 px-6 border-y border-white/5">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-5xl mb-12 uppercase">Obľúbené z <span class="text-[#FF4D00]">ponuky</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16 text-left">
+                <!-- Item 1 -->
+                <div class="menu-card p-6">
+                    <span class="text-xl font-bold text-[#FFB800] block mb-2">6,20 €</span>
+                    <h3 class="text-3xl mb-2">Dürüm Kebab</h3>
+                    <p class="text-gray-400 text-sm">Tortilla, šťavnaté kuracie mäso, fresh zelenina, domáci dresing.</p>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-card p-6 border-b-[#FFB800]">
+                    <span class="text-xl font-bold text-[#FFB800] block mb-2">8,90 €</span>
+                    <h3 class="text-3xl mb-2">Smash Burger</h3>
+                    <p class="text-gray-400 text-sm">Prémiové hovädzie, brioška, cheddar a chrumkavá slaninka.</p>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-card p-6">
+                    <span class="text-xl font-bold text-[#FFB800] block mb-2">7,40 €</span>
+                    <h3 class="text-3xl mb-2">Kebab Tanier</h3>
+                    <p class="text-gray-400 text-sm">Poriadna porcia mäsa, hranolky alebo ryža, čerstvý šalát.</p>
+                </div>
+            </div>
+
+            <a href="menu.html" class="inline-block border-2 border-[#FF4D00] text-[#FF4D00] px-10 py-4 font-['Bebas_Neue'] text-2xl hover:bg-[#FF4D00] hover:text-white transition-all uppercase">
+                Zobraziť kompletný jedálny lístok
+            </a>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="recenzie" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-6xl mb-16 uppercase">Hlas <span class="text-[#FFB800]">ulice</span></h2>
+            
+            <!-- Grid setup: 1 stĺpec na mobile, 2 stĺpce na PC -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Review 1 (Mario Bunda) -->
+                <div class="review-card p-8">
+                    <div class="text-[#FFB800] mb-4 text-xl">⭐⭐⭐⭐⭐</div>
+                    <p class="italic mb-6 text-gray-300 text-lg leading-relaxed">
+                        "Nový podnik KebabSpot ma veľmi milo prekvapil. Kebab bol šťavnatý, mäso dobre ochutené a zelenina čerstvá. Porcia bola poctivá a pomer cena/kvalita je veľmi dobrý."
+                    </p>
+                    <p class="font-bold uppercase tracking-widest text-sm">— Mario Bunda</p>
+                </div>
+
+                <!-- Review 2 (Alexandra Stefánová) -->
+                <div class="review-card p-8">
+                    <div class="text-[#FFB800] mb-4 text-xl">⭐⭐⭐⭐⭐</div>
+                    <p class="italic mb-6 text-gray-300 text-lg leading-relaxed">
+                        "Ak hľadáte fakt poctivý kebab, toto je ono! Úprimne, už dávno som nejedla niečo tak dobré. Mäso bolo neskutočne šťavnaté a tie brutálne porcie."
+                    </p>
+                    <p class="font-bold uppercase tracking-widest text-sm">— Alexandra Stefánová</p>
+                </div>
+
+                <!-- Review 3 (Piotr Chaplinski) -->
+                <div class="review-card p-8">
+                    <div class="text-[#FFB800] mb-4 text-xl">⭐⭐⭐⭐⭐</div>
+                    <p class="italic mb-6 text-gray-300 text-lg leading-relaxed">
+                        "Najlepší kebab v Košiciach! Obrovské porcie a príjemné ceny, milá obsluha a zadarmo ovocie po jedle pri pokladni. 😋"
+                    </p>
+                    <p class="font-bold uppercase tracking-widest text-sm">— Piotr Chaplinski</p>
+                </div>
+
+                <!-- Review 4 (Veronika Stehnáč) -->
+                <div class="review-card p-8">
+                    <div class="text-[#FFB800] mb-4 text-xl">⭐⭐⭐⭐⭐</div>
+                    <p class="italic mb-6 text-gray-300 text-lg leading-relaxed">
+                        "Mäso šťavnaté, čerstvá zelenina, super omáčky a porcia ktorú je problém dojesť. Mali sme kebab tanier ale bol to skôr TANIERISKO 🤣"
+                    </p>
+                    <p class="font-bold uppercase tracking-widest text-sm">— Veronika Stehnáč</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Hours Section -->
+    <section id="kontakt" class="py-24 bg-black/50 px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-6xl mb-10 uppercase text-gradient">Nájdeš nás</h2>
+                <div class="space-y-6 text-xl">
+                    <div>
+                        <p class="text-gray-500 uppercase text-xs font-bold tracking-widest mb-1">Adresa</p>
+                        <p>Boženy Němcovej 27/30, 040 01 Košice</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-500 uppercase text-xs font-bold tracking-widest mb-1">Otváracie hodiny</p>
+                        <p>Pondelok – Nedeľa: 10:00 – 23:00</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-500 uppercase text-xs font-bold tracking-widest mb-1">Telefón</p>
+                        <p class="text-[#FFB800] font-bold">+421 948 535 235</p>
+                    </div>
+                </div>
+            </div>
+            <div class="h-[450px] rounded-2xl overflow-hidden border-2 border-white/10 shadow-2xl">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2631.9540292534825!2d21.242273!3d48.734685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ee16a1b637505%3A0xc0f1b21237e19662!2zQm_FvmVueSBOxJttY292ZWogMjcsIDA0MCAwMSBLb8WhaWNlLCBTbG92YWtpYQ!5e0!3m2!1sen!2ssk!4v1715000000000!5m2!1sen!2ssk" 
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center border-t border-white/5 bg-black">
+        <div class="text-2xl font-bold tracking-tighter uppercase mb-4">KEBAB<span class="text-[#FF4D00]">SPOT</span></div>
+        <p class="text-gray-600 text-xs tracking-[0.4em] uppercase">Jedz. Označ. Zdieľaj. &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
